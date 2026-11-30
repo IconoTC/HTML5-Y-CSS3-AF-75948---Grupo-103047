@@ -1,0 +1,14 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+h1 {
+  color: #ba0b0b;
+  font-family: 'Inter Tight', sans-serif;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.5;
+}
