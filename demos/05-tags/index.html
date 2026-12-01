@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HTML Tags</title>
-    <link rel="icon" type="image/x-icon" href="./favicon.svg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 
 <body>
@@ -14,101 +15,209 @@
             <h1>Etiquetas HTML</h1>
             <p>Las etiquetas de HTML según el estándar</p>
         </hgroup>
-        <p>Aquí se incluyen menús de navegación, búsqueda y otros elementos de navegación y presentación.</p>
-        <nav>
+        <p role="definition" aria-label="Definición de la etiqueta Header">Aquí se incluyen menús de navegación,
+            búsqueda y otros elementos de navegación y presentación.</p>
+        <nav aria-label="Navegación principal">
             <ul>
                 <li><a href="#sectioning">Etiquetas de sección</a></li>
                 <li><a href="#grouping">Etiquetas de agrupación</a></li>
-                <li><a href="#text-level-semantics">Etiquetas de texto</a></li>
+                <li><a href="#text">Etiquetas de texto</a></li>
+                <li><a href="#links">Etiquetas de enlaces</a></li>
                 <li><a href="#other-tags">Otras etiquetas</a></li>
             </ul>
         </nav>
     </header>
 
-    <article>
-        <header>
-            <hgroup>
-                <h2>Importancia de la semántica en la Web</h2>
-                <p>Este es un artículo independiente y autocontenible.</p>
-            </hgroup>
-            <nav>
-                <p>Navegación en el artículo.</p>
-            </nav>
-        </header>
-        <p>Contenido del artículo...</p>
-        <footer>
-            <p>Publicado el 1 de enero de 2024</p>
-            <address>
-                <p>Autor: Juan Pérez</p>
-                <p>Email: <a href="mailto:juan.perez@example.com">juan.perez@example.com</a></p>
-            </address>
-        </footer>
-    </article>
-    
-    <aside>
+    <main>
+
+        <article aria-label="Artículo sobre la importancia de la semántica en la Web">
+            <header>
+                <hgroup>
+                    <h2>Importancia de la semántica en la Web</h2>
+                    <p>Este es un artículo independiente y autocontenible.</p>
+                </hgroup>
+                <nav aria-label="Navegación en el artículo">
+                    <p>Navegación en el artículo.</p>
+                </nav>
+            </header>
+            <p>Contenido del artículo...</p>
+            <footer>
+                <p>Publicado el 1 de enero de 2024</p>
+                <address>
+                    <p>Autor: Juan Pérez</p>
+                    <p>Email: <a href="mailto:juan.perez@example.com">juan.perez@example.com</a></p>
+                </address>
+            </footer>
+        </article>
+
+        <section aria-label="Etiquetas de sección" id="sectioning">
+            <h2>Etiquetas de sección (Sectioning)</h2>
+            <ul>
+                <li><code>&lt;body&gt;</code> - Contenido principal de la página.</li>
+                <li><code>&lt;h1&gt;, &lt;h2&gt;, &lt;h3&gt;, &lt;h4&gt;, &lt;h5&gt;, &lt;h6&gt;</code> - Títulos de la
+                    página.
+                </li>
+                <li><code>&lt;hgroup&gt;</code> - Grupo de títulos.</li>
+                <li><code>&lt;header&gt;</code> - Encabezado de la página o sección.</li>
+                <li><code>&lt;footer&gt;</code> - Pie de página o sección de cierre.</li>
+                <li><code>&lt;nav&gt;</code> - Navegación principal o secundaria.</li>
+                <li><code>&lt;section&gt;</code> - Sección temática de contenido.</li>
+                <li><code>&lt;article&gt;</code> - Contenido independiente y autocontenible.</li>
+                <li><code>&lt;address&gt;</code> - Información de contacto.</li>
+                <li><code>&lt;aside&gt;</code> - Contenido relacionado o complementario.</li>
+            </ul>
+        </section>
+        <section aria-label="Etiquetas de agrupación" id="grouping">
+            <h2>Etiquetas de agrupación (Grouping)</h2>
+            <ul>
+                <li><code>&lt;main&gt;</code> - Contenido principal de la página.</li>
+                <li><code>&lt;p&gt;</code> - Párrafo de texto.</li>
+                <li><code>&lt;hr&gt;</code> - Línea horizontal de separación.</li>
+                <li><code>&lt;pre&gt;</code> - Texto preformateado.</li>
+                <li><code>&lt;blockquote&gt;</code> - Cita en bloque.</li>
+                <li><code>&lt;ol&gt;</code> - Lista ordenada.</li>
+                <li><code>&lt;ul&gt;</code> - Lista desordenada.</li>
+                <li><code>&lt;li&gt;</code> - Elemento de lista.</li>
+                <li><code>&lt;dl&gt;</code> - Lista de definiciones.</li>
+                <li><code>&lt;dt&gt;</code> - Término de definición.</li>
+                <li><code>&lt;dd&gt;</code> - Descripción de definición.</li>
+            </ul>
+            <article aria-label="Artículo sobre las principales etiquetas de agrupación">
+                <header>
+                    <h3>Principales etiquetas de agrupación</h3>
+                </header>
+                <h4>Párrafos</h4>
+                <p> El párrafo es uno de los
+                    elementos más utilizados en HTML
+                    para crear bloques de texto.
+                </p>
+                <pre>
+                    Un parrafo pre
+                    respeta el fomato del texto 
+                    y        los espacios en blanco.
+                </pre>
+                <p>Por ejemplo en un bloque de código fuente.</p>
+                <pre>
+                    function saludar(nombre) {
+                        console.log("Hola, " + nombre + "!");
+                    }
+                </pre>
+                <p>Existen párrafos donde citamos contenido de otras fuentes. Para ello se utiliza la etiqueta <code>&lt;blockquote&gt;</code>.</p>
+                 <blockquote cite="https://www.example.com">
+                    Este es un ejemplo de una cita en bloque. Se utiliza para resaltar contenido citado de otras fuentes.
+                </blockquote>
+                <h4>Listas</h4>
+                <p>Las listas son útiles para organizar información de manera estructurada.</p>
+                <ul>
+                    <li>Pepe</li>
+                    <li>Juan</li>
+                    <li>María</li>
+                    <li>Elena</li>
+                </ul>
+                <hr>
+                <ol style="list-style: decimal-leading-zero">
+                    <li>Lunes</li>
+                    <li>Martes</li>
+                    <li>Miércoles</li>
+                    <li>Jueves</li>
+                </ol>
+                <p>Un caso más son las listas de definición.</p>
+                <dl>
+                    <dt>HTML</dt>
+                    <dd>Lenguaje de marcado para la creación de páginas web.</dd>
+                    <dt>CSS</dt>
+                    <dd>Lenguaje de estilos para la presentación de páginas web.</dd>
+                    <dt>JavaScript</dt>
+                    <dd>Lenguaje de programación para la interactividad en páginas web.</dd>
+                </dl>
+                <p>Otro sería los elementos de un menu.</p>
+                <menu>
+                    <li>Inicio</li>
+                    <li>Acerca de</li>
+                    <li>Servicios</li>
+                    <li>Contacto</li>
+                </menu>
+                <p>Las listas pueden contener otras listas Los ul, ol y menu SOLO pueden contener directamente li</p>
+                <ul>
+                    <li>Frutas
+                        <ul>
+                            <li>Manzana</li>
+                            <li>Banana</li>
+                            <li>Naranja</li>
+                        </ul>
+                    </li>
+                    <li>Verduras
+                        <ul>
+                            <li>Zanahoria</li>
+                            <li>Lechuga</li>
+                            <li>Tomate</li>
+                        </ul>
+                    </li>
+                </ul>
+            </article>
+        </section>
+        <section aria-label="Etiquetas de texto" id="text">
+            <h2>Etiquetas de texto (Text-level semantics)</h2>
+            <ul>
+                <li><code>&lt;strong&gt;</code> - Texto importante.</li>
+                <li><code>&lt;em&gt;</code> - Texto con énfasis.</li>
+                <li><code>&lt;sup&gt;</code> - Texto superíndice.</li>
+                <li><code>&lt;sub&gt;</code> - Texto subíndice.</li>
+                <li><code>&lt;small&gt;</code> - Texto con la "letra pequeña".</li>
+                <li>Etiquetas especificas.
+                    <ul>
+                        <li><code>&lt;abbr&gt;</code> - Abreviatura.</li>
+                        <li><code>&lt;cite&gt;</code> - Cita de una obra.</li>
+                        <li><code>&lt;dfn&gt;</code> - Definición de un término.</li>
+                        <li><code>&lt;kbd&gt;</code> - Entrada de teclado.</li>
+                        <li><code>&lt;samp&gt;</code> - Salida de un programa.</li>
+                        <li><code>&lt;var&gt;</code> - Variable en un programa.</li>
+                    </ul>
+                </li>
+                <li>Etiquetas resignificativas
+                    <ul>
+                        <li><code>&lt;b&gt;</code> - Texto en negrita.</li>
+                        <li><code>&lt;i&gt;</code> - Texto en cursiva.</li>
+                        <li><code>&lt;u&gt;</code> - Texto subrayado.</li>
+                        <li><code>&lt;s&gt;</code> - Texto tachado.</li>
+                    </ul>
+                </li>
+                <li><code>&lt;mark&gt;</code> - Texto resaltado.</li>
+                <li><code>&lt;time&gt;</code> - Fecha y hora.</li>
+            </ul>
+        </section>
+        <section aria-label="Etiquetas de enlaces" id="links">
+            <h2>Etiquetas de enlaces (Links)</h2>
+            <ul>
+                <li><code>&lt;a&gt;</code> - Enlace a otra página o recurso.</li>
+                <li><code>&lt;area&gt;</code> - Área clickeable en una imagen map.</li>
+            </ul>
+            
+            <a href="https://www.google.com" target="_blank" rel="external noreferrer">Enlace a Google</a>
+        </section>
+        <section aria-label="Otras etiquetas" id="other-tags">
+            <h2>OtrasEtiquetas</h2>
+            <h3>Etiquetas de edición (Edits)</h3>
+                <li><code>&lt;del&gt;</code> - Texto eliminado.</li>
+                <li><code>&lt;ins&gt;</code> - Texto insertado.</li>
+
+            <h3>Etiquetas de contenido incrustado (Embedded content)</h3>
+            <h3>Etiquetas de datos tabulares (Tabular data)</h3>
+            <h3>Etiquetas de formularios (Forms)</h3>
+            <h3>Etiquetas de elementos interactivos (Interactive elements)</h3>
+            <h3>Etiquetas de scripting (Scripting)</h3>
+            <h3>Etiquetas de elementos personalizados (Custom elements)</h3>
+        </section>
+    </main>
+
+    <aside aria-label="Contenido relacionado">
         <h2>Nuestro curso</h2>
         <p>Este es un contenido relacionado o complementario.</p>
         <p><a href="#">Más información</a></p>
         <p>Información más o menos publicitaria.</p>
+        <button>Comprar</button>
     </aside>
 
-    <section>
-        <h2>Etiquetas de sección (Sectioning)</h2>
-        <ul>
-            <li><code>&lt;body&gt;</code> - Contenido principal de la página.</li>
-            <li><code>&lt;h1&gt;, &lt;h2&gt;, &lt;h3&gt;, &lt;h4&gt;, &lt;h5&gt;, &lt;h6&gt;</code> - Títulos de la
-                página.
-            </li>
-            <li><code>&lt;hgroup&gt;</code> - Grupo de títulos.</li>
-            <li><code>&lt;header&gt;</code> - Encabezado de la página o sección.</li>
-            <li><code>&lt;footer&gt;</code> - Pie de página o sección de cierre.</li>
-            <li><code>&lt;nav&gt;</code> - Navegación principal o secundaria.</li>
-            <li><code>&lt;section&gt;</code> - Sección temática de contenido.</li>
-            <li><code>&lt;article&gt;</code> - Contenido independiente y autocontenible.</li>
-            <li><code>&lt;address&gt;</code> - Información de contacto.</li>
-            <li><code>&lt;aside&gt;</code> - Contenido relacionado o complementario.</li>
-        </ul>
-    </section>
-    <section>
-        <h2>Etiquetas de agrupación (Grouping)</h2>
-        <ul>
-            <li><code>&lt;main&gt;</code> - Contenido principal de la página.</li>
-            <li><code>&lt;p&gt;</code> - Párrafo de texto.</li>
-            <li><code>&lt;hr&gt;</code> - Línea horizontal de separación.</li>
-            <li><code>&lt;pre&gt;</code> - Texto preformateado.</li>
-            <li><code>&lt;blockquote&gt;</code> - Cita en bloque.</li>
-            <li><code>&lt;ol&gt;</code> - Lista ordenada.</li>
-            <li><code>&lt;ul&gt;</code> - Lista desordenada.</li>
-            <li><code>&lt;li&gt;</code> - Elemento de lista.</li>
-            <li><code>&lt;dl&gt;</code> - Lista de definiciones.</li>
-            <li><code>&lt;dt&gt;</code> - Término de definición.</li>
-            <li><code>&lt;dd&gt;</code> - Descripción de definición.</li>
-        </ul>
-    </section>
-    <section>
-        <h2>Etiquetas de texto (Text-level semantics)</h2>
-        <ul>
-            <li><code>&lt;em&gt;</code> - Texto en cursiva.</li>
-            <li><code>&lt;strong&gt;</code> - Texto en negrita.</li>
-            <li><code>&lt;small&gt;</code> - Texto pequeño.</li>
-            <li><code>&lt;mark&gt;</code> - Texto resaltado.</li>
-            <li><code>&lt;del&gt;</code> - Texto tachado.</li>
-            <li><code>&lt;ins&gt;</code> - Texto insertado.</li>
-            <li><code>&lt;sub&gt;</code> - Texto subíndice.</li>
-            <li><code>&lt;sup&gt;</code> - Texto superíndice.</li>
-        </ul>
-    </section>
-    <section>
-        <h2>OtrasEtiquetas</h2>
-        <h3>Etiquetas de enlaces (Links)</h3>
-        <h3>Etiquetas de edición (Edits)</h3>
-        <h3>Etiquetas de contenido incrustado (Embedded content)</h3>
-        <h3>Etiquetas de datos tabulares (Tabular data)</h3>
-        <h3>Etiquetas de formularios (Forms)</h3>
-        <h3>Etiquetas de elementos interactivos (Interactive elements)</h3>
-        <h3>Etiquetas de scripting (Scripting)</h3>
-        <h3>Etiquetas de elementos personalizados (Custom elements)</h3>
-    </section>
     <footer>
         <p>© 2024 - Todos los derechos reservados.</p>
     </footer>
