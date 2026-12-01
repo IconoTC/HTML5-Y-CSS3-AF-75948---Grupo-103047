@@ -44,31 +44,33 @@
 
 ### Dia 1 (Lunes 30/11/2026)
 
-<!-- - Presentación formador y alumnos. Curso
+- Presentación formador y alumnos. Curso
 - Requisitos técnicos
   - Navegador web actualizado (Google Chrome, ...)
   - Editor de código (Visual Studio Code, ...)
   - Repositorio GitHub
     - Documentación
     - Recursos y tools
-- Introducción a HTML
+
+- Introducción a HTML  
   - Arquitectura de aplicaciones Web
   - El lenguaje HTML (demo-01)
     - Etiquetas y atributos
     - Hipertexto: links HTML
     - Imágenes
-    - Comentarios -->
-
-[descanso]
-
-<!-- - Validación y estructura de un documento HTML (demo-02)
+    - Comentario
+    - Etiquetas más usadas: p, h1-h6, a, img, div, span
+  
+- Validación y estructura de un documento HTML (demo-02)
   - Elementos imprescindibles y recomendables
-  - Documentos HTML5_ html, head, body
-  - Etiquetas más usadas: p, h1-h6, a, img, div, span
+  - Documentos HTML5: html, head, body
+  - Favicon: .ico v. .svg
 
 - HTML en la Web (demo-03)
   - Interacción con CSS
   - Interacción con JavaScript
+
+[descanso] 11:30 - 12:00
 
 - Elementos del head (demo-04)
   - Metadatos
@@ -76,45 +78,44 @@
   - Enlaces a recursos externos: favicon, CSS, JavaScript, fuentes, ... 
   - Metadatos para SEO y redes sociales
 
-- Revisión del estándar HTML. Clasificación de etiquetas.  -->
+- Revisión del estándar HTML. Clasificación de etiquetas.
+
+- Etiquetas principales de HTML (demo-05): tags
+
+- Sectioning:
+  - `<header>`: Encabezado de una sección o página.
+  - `<footer>`: Pie de página o sección.
+  - headings: `<h1>` a `<h6>`: Títulos y subtítulos de secciones.
+  - `<hgroup>`: Agrupación de encabezados y párrafos relacionados.
+  - `<nav>`: Contenedor de enlaces de navegación.
+  - `<section>`: Agrupación temática de contenido.
+  - `<article>`: Contenido independiente y autocontenible.
+  - `<address>`: Información de contacto del autor o propietario de la página.
+  - `<aside>`: Contenido relacionado pero separado del contenido principal.
+
+  - header y footer en secciones y artículos
+  - uso de hgroup y headings
+  - validación de la estructura
+  - section v. article
 
 ### Dia 2 (Martes 01/12/2026)
 
-<!-- - Etiquetas principales de HTML (demo-05): Porfolio
+- Sectioning (2):
+  - `<main>`: (grouping) Contenido principal de la página (etiqueta de grouping).
 
-- Semántica en HTML5 y roles Aria
-- Sectioning:
--   - `<header>`: Encabezado de una sección o página.
-    - `<footer>`: Pie de página o sección.
-    - `<main>`: Contenido principal de la página (etiqueta de grouping).
-    - headings: `<h1>` a `<h6>`: Títulos y subtítulos de secciones.
-    - `<hgroup>`: Agrupación de encabezados y párrafos relacionados.
-    - `<nav>`: Contenedor de enlaces de navegación.
-    - `<section>`: Agrupación temática de contenido.
-    - `<article>`: Contenido independiente y autocontenible.
-    - `<address>`: Información de contacto del autor o propietario de la página.
-
-- roles aria y aria-label
-- header y footer en secciones y artículos
-- uso de clases y css para cambiar la estética de los elementos semánticos (e.g. headings)
-- validación de la estructura
+  - Semántica en HTML5 y roles Aria
+    - uso de clases y css para cambiar la estética de los elementos semánticos (e.g. headings)
+    - roles aria y aria-label
 
 Otras etiquetas:
   - grouping
-    - listas: `<ul>`, `<ol>`, `<li>`
     - párrafos: `<p>`
+    - `<pre>`: Texto preformateado.
+    - `<blockquote>`
+    - `<hr>` 
+    - listas: `<ul>`, `<ol>`, `<li>`, `<menu>` 
+    - `<dl>`, `<dt>` and `<dd>`
     - `<div>`: Contenedor genérico sin significado semántico específico (etiqueta de grouping).
-- enlaces (anchor): `<a>`: enlaces externos o internos a la página -->
-
-[descanso]
-
-<!-- - Otras etiquetas de sectioning y grouping
-  - `<aside>`: Contenido relacionado pero separado del contenido principal.
-  - `<menu>` 
-  - `<dl>`, `<dt>` and `<dd>`
-  - `<hr>` 
-  - `<pre>` 
-  - `<blockquote>`
 
 - Text formatting:
   - `<strong>`: Texto importante.
@@ -122,6 +123,11 @@ Otras etiquetas:
   - `<small>`: Texto de menor importancia.
   - ...
 
+- enlaces (anchor): `<a>`: enlaces externos o internos a la página 
+
+[descanso]
+
+- Nuevas páginas: enlaces entre páginas
 - Embedding content:
   - `<img>`: Incrustación de imágenes en la página.
   - `<figure>` and `<figcaption>` 
@@ -130,7 +136,15 @@ Otras etiquetas:
   - `<video>`: Reproducción de video.
   - `<audio>`: Reproducción de audio.
 
-- Nueva página 'contactos': enlaces entre páginas
+- Tablas en html
+  - `<table>`: Contenedor para una tabla de datos.
+  - `<tr>`: Fila de la tabla.
+  - `<th>`: Celda de encabezado de la tabla.
+  - `<td>`: Celda de datos de la tabla.
+
+### Dia 3 (Miércoles 02/12/2026)
+
+<!-- 
 - Formularios:
   - `<form>`: Contenedor para elementos de formulario.
   - `<input>`: Campos de entrada de datos.
@@ -139,14 +153,7 @@ Otras etiquetas:
   - `<button>`: Botón interactivo.
   - `<label>`: Etiqueta para elementos de formulario. -->
 
-### Dia 3 (Miércoles 02/12/2026)
-
-<!-- - Tablas en html
-  - `<table>`: Contenedor para una tabla de datos.
-  - `<tr>`: Fila de la tabla.
-  - `<th>`: Celda de encabezado de la tabla.
-  - `<td>`: Celda de datos de la tabla.
-
+<!--
 - Elementos interactivos y multimedia
   - De otros tipos: `<a>`, `<button>` (diferencioias), `<input>` ...     
   - `<details>`: Contenido adicional que el usuario puede mostrar u ocultar.
