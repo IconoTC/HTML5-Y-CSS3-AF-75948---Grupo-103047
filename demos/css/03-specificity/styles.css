@@ -1,0 +1,13 @@
+ p {
+    color: #0b0bb5;
+ }
+
+ p.error {
+    color: #ba0b0b;
+  }
+
+#level1 {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    color: #664e05 !important;
+  }

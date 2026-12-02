@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectores en CSS</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon.svg" type="image/x-icon">
+</head>
+
+<body>
+    <header>
+        <h1>Demostración de Selectores CSS</h1>
+        <p>Este párrafo es hermano adyacente de h1.</p>
+        <p>Este párrafo es hermano general de h1.</p>
+        <nav>
+            <ul>
+                <li><a href="index.html#selectores">Inicio</a></li>
+                <li><a href="index.html#lista">Lista</a></li>
+                <li><a href="#pseudo-clases">Pseudo-clases</a></li>
+                <li><a href="#pseudo-elementos">Pseudo-elementos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="pseudo-clases">
+            <h2>Pseudo-clases</h2>
+            <p>Este párrafo es un ejemplo de pseudo-clase.</p>
+            <a href="#">Enlace de ejemplo</a>
+            <button>Botón de ejemplo</button>
+            <ul>
+                <li>Perro</li>
+                <li>Gato</li>
+                <li>Caballo</li>
+                <li>Hamster</li>
+                <li>Conejo</li>
+                <li>Ornitorrinco</li>
+            </ul>
+        </section>
+        <img src="https://via.placeholder.com/1500" alt="Imagen de ejemplo">
+        <section id="pseudo-elementos">
+            <h2>Pseudo-elementos</h2>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Iste, soluta! Totam numquam incidunt repellat
+                veniam, quae facilis minus, expedita aperiam minima laudantium et ad, vero nihil velit eos veritatis
+                earum?</p>
+            <p>Blanditiis possimus doloribus nam id quidem, accusantium minus libero officiis, corporis at quasi iusto!
+                Mollitia, sunt reprehenderit error consequatur molestias id adipisci iusto dolorem, veniam voluptas non
+                laudantium ipsam libero!</p>
+            <p>Nisi mollitia vero voluptas at, odio quos omnis a, commodi eum nam sed cumque impedit perferendis
+                accusantium earum vitae obcaecati veniam qui eveniet dolorum explicabo ex praesentium animi! Quam, quod.
+            </p>
+            <details>
+                <summary>Más información</summary>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+            </details>
+        </section>
+
+        <section id="formulario" aria-label="Formulario de ejemplo">
+            <h2>Usando un fromulario</h2>
+            <form>
+                <label for="nombre">
+                    <span>Nombre</span>
+                    <input type="text" name="nombre" placeholder="Nombre" required />
+                </label>
+
+                <label for="adress">
+                    <span>Direccion</span>
+                    <input type="text" name="adress" placeholder="Direccion" />
+                </label>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Demostración de Selectores CSS</p>
+        <a href="https://mdn.github.io/" target="_blank">MDN Web Docs</a>
+    </footer>
