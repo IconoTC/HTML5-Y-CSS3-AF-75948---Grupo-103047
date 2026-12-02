@@ -11,8 +11,8 @@
 
 <body>
     <header aria-label="Cabecera de la página" id="cabecera">
+        <img src="logo-coders.svg" alt="Logo de coders" width="50" height="50">
         <hgroup>
-            <img src="logo-coders.svg" alt="Logo de coders" width="50" height="50">
             <h1>Porfolio de Pepe Pérez</h1>
             <p>Desarrollador web</p>
         </hgroup>
@@ -30,8 +30,88 @@
         <section aria-label="Contacto" id="Contacto">
             <header>
                 <h2>Contacto</h2>
-                </h2>
+                <p>¿Tienes alguna pregunta? ¡Contáctame!</p>
             </header>
+            <!-- <form> -->
+            <form action="https://formspree.io/f/mnqvydqv" method="POST">
+                <h3>Formulario de contacto</h3>
+                <div>
+                    <label for="subject">Asunto:</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                <fieldset>
+                    <legend>Tipo de consulta:</legend>
+                    <label for="consulta-general">
+                        <input type="radio" id="consulta-general" name="tipo-consulta" value="general" required>
+                        Consulta general
+                    </label>
+                    <label for="consulta-proyecto">
+                        <input type="radio" id="consulta-proyecto" name="tipo-consulta" value="proyecto">
+                        Consulta sobre proyecto
+                    </label>
+                    <label for="consulta-servicio">
+                        <input type="radio" id="consulta-servicio" name="tipo-consulta" value="servicio">
+                        Consulta sobre servicio
+                    </label>
+                </fieldset>
+                <div>
+                    <label>
+                        <span>Nombre</span>:
+                        <input type="text" name="nombre">
+                    </label>
+                </div>
+                <div>
+                    <label for="email">
+                        Correo electrónico:
+                        <input type="email" id="email" name="email">
+                    </label>
+                </div>
+
+                <div>
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5"></textarea>
+                </div>
+                <div>
+                    <label for="archivo">Adjuntar archivo:</label>
+                    <input type="file" id="archivo" name="archivo">
+                </div>
+                <div>
+                    <label for="pais">País:</label>
+                    <select id="pais" name="pais" required>
+                        <option value="">Seleccione un país</option>
+                        <option value="es">España</option>
+                        <option value="mx">México</option>
+                        <option value="ar">Argentina</option>
+                        <option value="co">Colombia</option>
+                        <option value="cl">Chile</option>
+                        <optgroup label="Otros países">
+                            <option value="us">Estados Unidos</option>
+                            <option value="ca">Canadá</option>
+                            <option value="br">Brasil</option>
+                            <option value="fr">Francia</option>
+                            <option value="ot">Otros</option>
+                        </optgroup>   
+                    </select>
+                </div>
+                <div>
+                    <label for="terminos">
+                        <input type="checkbox" id="terminos" name="terminos" required>
+                        Acepto los términos y condiciones
+                    </label>
+                </div>
+                <div>
+                    <label for="informacion">
+                        <input type="checkbox" id="informacion" name="informacion">
+                        Deseo recibir más informacion sobre servicios y proyectos
+                    </label>
+                </div>
+
+                <div>
+                    <input type="hidden" name="enviado" value="true">
+                </div>
+
+                <button type="submit">Enviar</button>
+            </form>
 
 
             <a href="#cabecera">Volver al inicio</a>

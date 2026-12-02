@@ -7,6 +7,7 @@
     <title>Inicio | Portfolio</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="logo-coders.svg" type="image/svg+xml">
+
 </head>
 
 <body>
@@ -27,6 +28,26 @@
     </header>
     <hr>
     <main>
+        <dialog>
+            <p>Texto del diálogo...</p>
+            <button>Botón de cierre</button>
+        </dialog>
+
+        <button popovertarget="foo">Toggle the popover</button>
+        <div id="foo" popover>Popover content</div>
+
+        <details>
+            <summary>Detalles</summary>
+            <p>Texto de los detalles...</p>
+            <p>Más texto de los detalles...</p>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore impedit unde, fugit libero enim
+                iusto, corporis deserunt explicabo harum ipsum error repellat minus suscipit quidem. Sapiente porro a et
+                laudantium.</p>
+            <p>Tenetur, neque pariatur, culpa soluta et natus perspiciatis suscipit exercitationem, distinctio qui sint
+                aspernatur animi! Fuga, distinctio necessitatibus quia non voluptatem aspernatur provident alias commodi
+                porro animi quibusdam facilis repellendus.</p>
+        </details>
+
         <section aria-label="Sobre mí" id="sobre-mi">
             <header>
                 <h2>Sobre mí</h2>
@@ -62,6 +83,22 @@
 
             <a href="#cabecera">Volver al inicio</a>
         </section>
+        <section aria-label="Questions" id="questions">
+            <header>
+                <h2>Preguntas frecuentes</h2>
+            </header>
+            <details name="preguntas">
+                <summary>¿Cuál es tu lenguaje de programación favorito?</summary>
+                <dd>Mi lenguaje de programación favorito es JavaScript.</dd>
+            </details>
+            <details name="preguntas">
+                <summary>¿Cuál es tu framework favorito?</summary>
+                <dd>Mi framework favorito es React.</dd>
+            </details>
+            <details name="preguntas">
+                <summary>¿Cuál es tu editor de código favorito?</summary>
+                <dd>Mi editor de código favorito es Visual Studio Code.</dd>
+            </details>
     </main>
     <hr>
     <footer aria-label="Pie de página">
@@ -78,6 +115,15 @@
             </li>
         </ul>
     </footer>
+
+     <script>
+        const dlg = document.querySelector("dialog");
+        dlg.showModal();        
+        const btn = document.querySelector("dialog button");
+        btn.addEventListener("click", () => {
+            dlg.close();
+        });
+    </script>
 </body>
 
 </html>
