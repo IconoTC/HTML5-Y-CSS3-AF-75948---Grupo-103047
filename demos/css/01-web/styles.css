@@ -1,0 +1,9 @@
+h1 {
+  color: #ba0b0b;
+}
+
+@media (width > 600px) {
+  h1 {
+    color: #322723;
+  }
+}
