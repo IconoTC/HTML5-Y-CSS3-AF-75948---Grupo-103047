@@ -125,9 +125,9 @@ Otras etiquetas:
 
 - enlaces (anchor): `<a>`: enlaces externos o internos a la página 
 
-[descanso]
+[descanso] 11:30 - 12:00
 
-- Nuevas páginas: enlaces entre páginas
+- Nuevas páginas: enlaces entre páginas (demo-06): porfolio
 - Embedding content:
   - `<img>`: Incrustación de imágenes en la página.
   - `<figure>` and `<figcaption>` 
@@ -144,18 +144,21 @@ Otras etiquetas:
 
 ### Dia 3 (Miércoles 02/12/2026)
 
-<!-- 
 - Formularios:
   - `<form>`: Contenedor para elementos de formulario.
   - `<input>`: Campos de entrada de datos.
+  - `<input type="checkbox">`: Casilla de verificación.
+  - `<input type="radio">`: Botón de opción.
   - `<textarea>`: Área de texto multi-linear.
   - `<select>`: Menú desplegable.
   - `<button>`: Botón interactivo.
-  - `<label>`: Etiqueta para elementos de formulario. -->
+  - `<label>`: Etiqueta para elementos de formulario.
+  - `<fieldset>`: Contenedor para agrupar elementos de formulario.
+  - `<legend>`: Título para un grupo de elementos (fieldset) de formulario.
 
-<!--
+
 - Elementos interactivos y multimedia
-  - De otros tipos: `<a>`, `<button>` (diferencioias), `<input>` ...     
+  - De otros tipos: `<a>`, `<button>`, `<input>` ...     
   - `<details>`: Contenido adicional que el usuario puede mostrar u ocultar.
   - `<summary>`: Resumen o título para el contenido de `<details>`.
   - `<dialog>`: Diálogo modal o ventana emergente.
@@ -164,25 +167,24 @@ Otras etiquetas:
 - CSS
   - Concepto de CSS: propósito,
   - Inclusión de CSS en HTML: inline, interno, externo 
-  - Arquitectura de CSS: selectores, propiedades, valores, reglas, hojas de estilo -->
+  - Arquitectura de CSS: selectores, propiedades, valores, reglas, hojas de estilo
 
-[descanso]
+[descanso] 11:10 - 11:40
 
-<!-- - Selectores CSS
+- Selectores CSS
   - Selectores básicos: por etiqueta, clase, id
   - Selectores de agrupación y descendencia
   - Alternativa actual: anidamiento (nesting) de selectores
   - Selectores de atributos
   - Pseudo-clases y pseudo-elementos
 
+
 - Especificidad y herencia de estilos
   - Reglas de especificidad: inline > id > clase > etiqueta
   - Herencia de estilos: cómo los estilos se propagan a través del árbol DOM
-  - Resolución de conflictos: cómo se aplican los estilos cuando hay múltiples reglas que coinciden -->
+  - Resolución de conflictos: cómo se aplican los estilos cuando hay múltiples reglas que coinciden
 
-### Dia 4 (Jueves 03/12/2026)
-
-<!-- - Elementos del lenguaje CSS
+- Elementos del lenguaje CSS
   - Pseudo-elementos: 
     - `::first-letter`, 
     - `::first-line`,
@@ -190,10 +192,18 @@ Otras etiquetas:
     - `::after`,
     - `::marker`,
   - Pseudo-clases: 
-    - `:target`,
     - `:hover`, 
     - `:focus`, 
     - `:nth-child()`, ...
+
+
+### Dia 4 (Jueves 03/12/2026)
+
+<!--
+- Elementos del lenguaje CSS
+  - Pseudo-clases: 
+    - `:target`,
+
 
   - Variables y funciones CSS
     - Variables CSS: `--nombre-variable`
