@@ -1,13 +1,27 @@
- p {
-    color: #0b0bb5;
- }
+html {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  margin: 1rem;
+  border: 1px solid #000;
+  padding: 1rem;
 
- p.error {
-    color: #ba0b0b;
-  }
+  color: #6d0b0b;
+}
+
+p {
+  color: #0b0bb5;
+}
+
+p.error {
+  color: #ba0b0b;
+}
 
 #level1 {
-    font-size: 1.2rem;
-    line-height: 1.5;
-    color: #664e05 !important;
-  }
+  font-size: 1.2rem;
+  line-height: 1.5;
+  color: #664e05 !important;
+}
+
+a {
+  color: inherit;
+}

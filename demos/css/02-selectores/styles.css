@@ -1,7 +1,7 @@
 /* Selectores en CSS */
 
 /* Selector de tipo o etiqueta */
-h1,
+header,
 h2 {
   color: #ba0b0b;
 }
@@ -111,6 +111,17 @@ section#pseudo-elementos {
     content: "➕";
     font-size: 1.5rem;
   }
+}
+
+section {
+  display: none;
+}
+
+section:target {
+  display: block;
+  background-color: #f0f0f0;
+  border: 2px solid #0b0bb5;
+  padding: 1rem;
 }
 
 /* Pseudo-clases */
