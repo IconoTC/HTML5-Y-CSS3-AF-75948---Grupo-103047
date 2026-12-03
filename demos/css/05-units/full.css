@@ -1,0 +1,17 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    margin: 0;
+}
+
+header {
+    height: 10vh
+}
+
+h1 {
+    font-size: 2rem;
+    margin: 0;
+}
