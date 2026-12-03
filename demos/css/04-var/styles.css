@@ -1,0 +1,76 @@
+:root {
+  /* Paleta de colores */
+  --color-primary: black;
+  --color-secondary: bisque;
+  --color-back-primary: var(--color-secondary);
+  --color-back-secondary: brown;
+  --color-back-accent: rgb(86, 45, 45);
+
+  /* Tipografía */
+  --font-primary:
+    "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+
+  /* Escala de Tamaños de fuente */
+
+  --base: 1rem;
+  --scale: 1.2;
+
+  --font-size-x-large: calc(var(--font-size-large) * var(--scale));
+  --font-size-large: calc(var(--font-size-medium) * var(--scale));
+  --font-size-medium: calc(var(--base) * var(--scale));
+  --font-size-normal: var(--base);
+  --font-size-small: calc(var(--font-size-normal) / var(--scale));
+  --font-size-x-small: calc(var(--font-size-small) / var(--scale));
+
+}
+
+body {
+  font-family: var(--font-primary);
+  font-size: var(--font-size-normal);
+  color: var(--color-primary);
+  background-color: var(--color-back-primary);
+}
+
+header {
+    color: var(--color-secondary);
+    background-color: var(--color-back-secondary);
+    height: 5rem;
+}
+
+header, main {
+    padding-inline: 1rem;
+}
+
+h1 {
+    padding-block-start: 1rem;
+}
+
+h1, .h1 {
+    font-size: var(--font-size-x-large);
+}
+
+h2, .h2 {
+    font-size: var(--font-size-large);
+}
+h3, .h3 {
+    font-size: var(--font-size-medium);
+}
+h4, .h4 {
+    font-size: var(--font-size-normal);
+}
+h5, .h5 {
+    font-size: var(--font-size-small);
+}
+h6, .h6 {
+    font-size: var(--font-size-x-small);
+}
+p {
+    font-size: var(--font-size-normal);
+    margin-block: 0.5rem;
+}
+
+section[aria-label="Textos"] {
+    p {
+        margin-block: 0;
+    }
+}
