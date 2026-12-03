@@ -156,16 +156,16 @@ Otras etiquetas:
   - `<fieldset>`: Contenedor para agrupar elementos de formulario.
   - `<legend>`: Título para un grupo de elementos (fieldset) de formulario.
 
-
-- Elementos interactivos y multimedia
+- Elementos interactivos
   - De otros tipos: `<a>`, `<button>`, `<input>` ...     
   - `<details>`: Contenido adicional que el usuario puede mostrar u ocultar.
-  - `<summary>`: Resumen o título para el contenido de `<details>`.
+    - `<summary>`: Resumen o título para el contenido de `<details>`.
   - `<dialog>`: Diálogo modal o ventana emergente.
+  - atributo `popover`
   - JS: in-line v. scripts internos o externos
 
 - CSS
-  - Concepto de CSS: propósito,
+  - Concepto de CSS: propósito
   - Inclusión de CSS en HTML: inline, interno, externo 
   - Arquitectura de CSS: selectores, propiedades, valores, reglas, hojas de estilo
 
@@ -173,9 +173,9 @@ Otras etiquetas:
 
 - Selectores CSS
   - Selectores básicos: por etiqueta, clase, id
+  - Selectores de atributos
   - Selectores de agrupación y descendencia
   - Alternativa actual: anidamiento (nesting) de selectores
-  - Selectores de atributos
   - Pseudo-clases y pseudo-elementos
 
 
@@ -196,14 +196,23 @@ Otras etiquetas:
     - `:focus`, 
     - `:nth-child()`, ...
 
+- Posibles ejercicios
+
+  - [🕹️ 🌍QUIZ: Well aimed? How well do you know CSS selectors?](https://codepen.io/pehaa/full/ROapJZ)
+    Juego de preguntas sobre selectores CSS
+
+  - [🕹️ 🌍CSS Quiz - Specificity Wars](https://codepen.io/pehaa/pen/dEpvXN)
+    Juego de preguntas sobre la especificidad de los selectores CSS
 
 ### Dia 4 (Jueves 03/12/2026)
 
-<!--
+- Especificidad y herencia de estilos (2)
+  - Cascada en caso de igual especificidad: último estilo declarado
+  - Herencia de estilos: cómo los estilos se propagan a través del árbol DOM
+
 - Elementos del lenguaje CSS
   - Pseudo-clases: 
-    - `:target`,
-
+    - `:target`
 
   - Variables y funciones CSS
     - Variables CSS: `--nombre-variable`
@@ -211,27 +220,31 @@ Otras etiquetas:
     - Paletas de colores
     - Escala de tamaños para la tipografía
     - Guías de estilo (Style Guides)
-    - Hojas de CSS básicas -->
+    - Hojas de CSS básicas: reset 
 
-[descanso] 11:10 - 11:40
+[descanso] 11:15 - 11:45
 
-<!-- - Elementos del lenguaje CSS (continuación)
+- Elementos del lenguaje CSS (continuación)
   - Unidades de medida en CSS
-    - Absolutas: `px`, `cm`, `mm`, `in`, `pt`, `pc`
+    - Absolutas: `cm`, `mm`, `in`, `pt`, `pc`
+    - "Absolutas": `px`
     - Relativas: `%`, `em`, `rem`, `vw`, `vh`, `vmin`, `vmax`
     - Rem vs Em
-  
+
 - Diseño (Layout) de páginas web con CSS
   - Box model: contenido, padding, border, margin
     - Box-sizing: content-box vs border-box
   - Display: block, inline, inline-block, none
+<!-- 
   - Layouts clásicos: float, clear, inline-block
-  - Flexbox: diseño flexible para contenedores y elementos hijos -->
+-->
+  - Flexbox: diseño flexible para contenedores y elementos hijos (1)
 
 
 ### Dia 5 (Viernes 04/12/2026)
 
 <!-- - Diseño (Layout) de páginas web con CSS
+ - Flexbox: diseño flexible para contenedores y elementos hijos  (2)
   - Grid: diseño de cuadrícula para organizar elementos en filas y columnas  -->
 
 [descanso] 11:00 - 11:30
