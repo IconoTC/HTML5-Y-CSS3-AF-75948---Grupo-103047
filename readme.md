@@ -243,14 +243,16 @@ Otras etiquetas:
 
 ### Dia 5 (Viernes 04/12/2026)
 
-<!-- - Diseño (Layout) de páginas web con CSS
+- Diseño (Layout) de páginas web con CSS
  - Flexbox: diseño flexible para contenedores y elementos hijos  (2)
-  - Grid: diseño de cuadrícula para organizar elementos en filas y columnas  -->
+    - Ejemplo de un layout realista
 
-[descanso] 11:00 - 11:30
+  - Grid: diseño de cuadrícula para organizar elementos en filas y columnas 
+
+[descanso] 11:30 - 12:00
 [Encuesta] 
 
-<!-- - Position: static, relative, absolute, fixed & anchors
+- Position: static, relative, absolute, fixed & anchors
 
 - Responsive Web Design (RWD)
   - Media queries: diseño adaptativo para diferentes tamaños de pantalla
@@ -260,7 +262,18 @@ Otras etiquetas:
     - Mobile-only
   - Mobile-first design: enfoque de diseño que prioriza la experiencia móvil
     - Menus hamburguesa
-  - CSS Dinámico
-    - Transformaciones, transiciones y animaciones
+
+  - Ejemplo final: página web responsive con HTML5 y CSS3
+    - RWD Mobile First
+      - Menus
+      - Cambios en el layout
+      - Responsive directamente con Grid 
+      - Transformaciones y transiciones
+      - Cambios en las variables de :root
+      - Imágenes responsive en HTML
+
+<!-- No incluido
+  - CSS Dinámico: Transiciones y animaciones
   - Theme selector solo con CSS: has()
-  - Recortes de imágenes: shape-outside -->
+  - Recortes de imágenes: shape-outside 
+-->
