@@ -1,0 +1,49 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+header {
+  text-align: center;
+  color: white;
+  min-height: 100px;
+
+  h1 {
+    margin: 0;
+    padding: 0;
+    font-size: 2rem;
+  }
+}
+
+.container {
+  min-height: 100vh;
+  background-color: blueviolet;
+}
+
+.no-mobile {
+  display: none;
+}
+
+@media (width > 400px) {
+  div.container {
+    background-color: brown;
+  }
+  .mobile-only {
+    display: none;
+  }
+  .no-mobile {
+    display: block;
+  }
+}
+
+@media (width > 600px) {
+  div.container {
+    background-color: cadetblue;
+  }
+  header {
+    color: black;
+  }
+}
